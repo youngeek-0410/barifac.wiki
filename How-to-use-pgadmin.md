@@ -1,6 +1,4 @@
-# How to use pgadmin
-
-## Setup
+# Setup
 1. access to http://localhost:5050
 2. メールアドレスとパスワードを入力してログイン
     - email: PGADMIN_DEFAULT_EMAIL(docker-compose.yml)
@@ -15,6 +13,6 @@
     - Connection/Password: POSTGRES_PASSWORD(postgres.env)
 5. Click "Save"
 
-## Show table 
+# Show table 
 1. Select "Servers -> {General/Name} -> Databases -> {POSTGRES_DB} -> Schemas -> public -> Tables" in left tab.
 2. 任意のテーブルを右クリックして"View/Edit Data -> All Rows"
